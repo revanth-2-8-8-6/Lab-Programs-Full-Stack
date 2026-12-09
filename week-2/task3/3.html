@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML5 Semantic Tags</title>
+  <style>
+    header, footer { background:#333; color:#fff; padding:10px; text-align:center; }
+    nav { background:#ddd; padding:8px; }
+    nav a { margin-right:15px; }
+    main { display:flex; gap:20px; padding:10px; }
+    section, article { border:1px solid #aaa; padding:10px; margin-bottom:10px; }
+    aside { background:#f4f4c0; padding:10px; width:200px; }
+    .highlight { color:red; font-weight:bold; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Tech Website</h1>
+  </header>
+
+  <nav>
+    <a href="#news">News</a>
+    <a href="#articles">Articles</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <div>
+      <section id="news">
+        <h2>Latest News</h2>
+        <p>HTML5 introduced many <span class="highlight">semantic</span> elements.</p>
+      </section>
+
+      <article id="articles">
+        <h2>Article: Why Semantic HTML?</h2>
+        <p>Semantic tags improve accessibility, SEO and code readability.</p>
+        <figure>
+          <img src="me.jpg" alt="Sample figure" width="150">
+          <figcaption>Fig 1: A sample image with a caption</figcaption>
+        </figure>
+      </article>
+    </div>
+
+    <aside>
+      <h3>Related Links</h3>
+      <ul>
+        <li>HTML Basics</li>
+        <li>CSS Basics</li>
+        <li>JS Basics</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer id="contact">
+    <p>&copy; 2025 My Tech Website | contact@example.com</p>
+  </footer>
+</body>
+</html>
