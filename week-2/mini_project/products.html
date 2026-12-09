@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Catalog</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:20px; }
+    table { border-collapse:collapse; width:80%; margin:auto; }
+    th, td { border:1px solid #888; padding:10px; text-align:center; }
+    th { background:#eee; }
+    section { margin:30px auto; width:80%; border-bottom:1px solid #ccc; padding-bottom:15px; }
+    dt { font-weight:bold; margin-top:6px; }
+  </style>
+</head>
+<body>
+  <h1 id="top" style="text-align:center">Gadget Store - Product Catalog</h1>
+
+  <table>
+    <caption><b>Our Products</b></caption>
+    <thead>
+      <tr><th>Image</th><th>Product Name</th><th>Price</th><th>Buy Link</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><img src="laptop.jpg" alt="Laptop" width="80" height="80"></td>
+        <td>UltraBook Laptop</td>
+        <td>₹55,000</td>
+        <td><a href="#product1">Buy</a></td>
+      </tr>
+      <tr>
+        <td><img src="phone.jpg" alt="Smartphone" width="80" height="80"></td>
+        <td>Smart Phone X</td>
+        <td>₹22,000</td>
+        <td><a href="#product2">Buy</a></td>
+      </tr>
+      <tr>
+        <td><img src="watch.jpg" alt="Smart watch" width="80" height="80"></td>
+        <td>FitWatch Pro</td>
+        <td>₹6,500</td>
+        <td><a href="#product3">Buy</a></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <section id="product1">
+    <h2>UltraBook Laptop</h2>
+    <img src="laptop.jpg" alt="UltraBook Laptop" width="250">
+    <p>A lightweight laptop for work and study.</p>
+    <dl>
+      <dt>Processor</dt><dd>Intel Core i5, 12th Gen</dd>
+      <dt>RAM</dt><dd>16 GB DDR4</dd>
+      <dt>Storage</dt><dd>512 GB SSD</dd>
+      <dt>Battery</dt><dd>Up to 10 hours</dd>
+    </dl>
+    <a href="#top">Back to top</a>
+  </section>
+
+  <section id="product2">
+    <h2>Smart Phone X</h2>
+    <img src="phone.jpg" alt="Smart Phone X" width="250">
+    <p>A fast 5G smartphone with an excellent camera.</p>
+    <dl>
+      <dt>Display</dt><dd>6.5" AMOLED</dd>
+      <dt>Camera</dt><dd>64 MP + 12 MP</dd>
+      <dt>Memory</dt><dd>8 GB RAM / 128 GB storage</dd>
+      <dt>Battery</dt><dd>5000 mAh</dd>
+    </dl>
+    <a href="#top">Back to top</a>
+  </section>
+
+  <section id="product3">
+    <h2>FitWatch Pro</h2>
+    <img src="watch.jpg" alt="FitWatch Pro" width="250">
+    <p>A smartwatch that tracks fitness and sleep.</p>
+    <dl>
+      <dt>Display</dt><dd>1.4" Touch</dd>
+      <dt>Sensors</dt><dd>Heart rate, SpO2, GPS</dd>
+      <dt>Water Resistance</dt><dd>5 ATM</dd>
+      <dt>Battery</dt><dd>7 days</dd>
+    </dl>
+    <a href="#top">Back to top</a>
+  </section>
+
+  <section id="location">
+    <h2>Visit Our Store</h2>
+    <iframe title="Store location on Google Maps"
+      src="https://www.google.com/maps?q=Connaught+Place,New+Delhi&output=embed"
+      width="100%" height="350" style="border:0" allowfullscreen loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <p><a href="#top">Back to top</a></p>
+  </section>
+</body>
+</html>
