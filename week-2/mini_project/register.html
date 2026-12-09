@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Registration</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width:600px; margin:20px auto; }
+    fieldset { margin-bottom:15px; padding:12px; }
+    label { display:inline-block; min-width:140px; margin:5px 0; }
+    .req { color:red; }
+  </style>
+</head>
+<body>
+  <h1>User Registration</h1>
+  <p>Fields marked <span class="req">*</span> are required.</p>
+
+  <form action="#" method="post" enctype="multipart/form-data">
+
+    <fieldset>
+      <legend>Account Details</legend>
+
+      <label for="name">Full Name <span class="req">*</span></label>
+      <input type="text" id="name" name="name" required aria-required="true"
+             minlength="3" placeholder="Your full name"><br>
+
+      <label for="email">Email <span class="req">*</span></label>
+      <input type="email" id="email" name="email" required aria-required="true"
+             placeholder="you@example.com"><br>
+
+      <label for="pwd">Password <span class="req">*</span></label>
+      <input type="password" id="pwd" name="pwd" required aria-required="true"
+             minlength="6" title="At least 6 characters"><br>
+
+      <label for="cpwd">Confirm Password <span class="req">*</span></label>
+      <input type="password" id="cpwd" name="cpwd" required aria-required="true"
+             minlength="6"><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <label for="dob">Date of Birth <span class="req">*</span></label>
+      <input type="date" id="dob" name="dob" required aria-required="true"><br>
+
+      <p>Gender <span class="req">*</span>:
+        <input type="radio" id="m" name="gender" value="male" required aria-required="true">
+        <label for="m" style="min-width:0">Male</label>
+        <input type="radio" id="f" name="gender" value="female">
+        <label for="f" style="min-width:0">Female</label>
+        <input type="radio" id="o" name="gender" value="other">
+        <label for="o" style="min-width:0">Other</label>
+      </p>
+
+      <label for="country">Country <span class="req">*</span></label>
+      <select id="country" name="country" required aria-required="true">
+        <option value="">-- Select --</option>
+        <option>India</option>
+        <option>USA</option>
+        <option>UK</option>
+        <option>Australia</option>
+      </select><br>
+
+      <label for="photo">Profile Photo</label>
+      <input type="file" id="photo" name="photo" accept="image/*">
+    </fieldset>
+
+    <fieldset>
+      <legend>Skills</legend>
+      <input type="checkbox" id="s1" name="skills" value="html">
+      <label for="s1" style="min-width:0">HTML</label>
+      <input type="checkbox" id="s2" name="skills" value="css">
+      <label for="s2" style="min-width:0">CSS</label>
+      <input type="checkbox" id="s3" name="skills" value="js">
+      <label for="s3" style="min-width:0">JavaScript</label>
+      <input type="checkbox" id="s4" name="skills" value="python">
+      <label for="s4" style="min-width:0">Python</label>
+    </fieldset>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+
+  <script>
+    // Optional: HTML alone cannot compare two fields, so a small script checks the match.
+    const form = document.querySelector("form");
+    form.addEventListener("submit", function (e) {
+      const p = document.getElementById("pwd");
+      const c = document.getElementById("cpwd");
+      if (p.value !== c.value) {
+        c.setCustomValidity("Passwords do not match");
+        c.reportValidity();
+        e.preventDefault();
+      } else {
+        c.setCustomValidity("");
+      }
+    });
+  </script>
+</body>
+</html>
