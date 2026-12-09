@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A travel blog article about Munnar, Kerala">
+  <title>Travel Blog - Misty Mornings in Munnar</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; line-height:1.6; }
+    header { background:#2c7a7b; color:#fff; padding:15px; text-align:center; }
+    nav { background:#234e52; padding:10px; text-align:center; }
+    nav a { color:#fff; margin:0 15px; text-decoration:none; }
+    nav a:hover, nav a:focus { text-decoration:underline; }
+    .container { display:flex; gap:20px; padding:20px; flex-wrap:wrap; }
+    main { flex:3; min-width:300px; }
+    aside { flex:1; min-width:200px; background:#e6fffa; padding:15px; border-radius:6px; }
+    img, video { max-width:100%; }
+    footer { background:#333; color:#fff; text-align:center; padding:12px; }
+    footer a { color:#81e6d9; }
+  </style>
+</head>
+<body id="top">
+  <header role="banner">
+    <h1>Wanderlust Diaries</h1>
+    <p>Stories from the road</p>
+  </header>
+
+  <nav aria-label="Main navigation" role="navigation">
+    <a href="#article" title="Go to the article">Article</a>
+    <a href="#media" title="Watch the video">Video</a>
+    <a href="https://en.wikipedia.org/wiki/Munnar" target="_blank" rel="noopener" title="About Munnar">About Munnar</a>
+  </nav>
+
+  <div class="container">
+    <main role="main">
+      <article id="article">
+        <h2>Misty Mornings in Munnar</h2>
+        <p><small>Posted on 10 Jan 2025 by <strong>Your Name</strong></small></p>
+
+        <p>Nestled in the Western Ghats of Kerala, Munnar is a paradise of rolling
+        tea plantations, cool breezes and mist-covered hills. Waking up at sunrise
+        and watching clouds drift through the valley is an experience that stays
+        with you forever.</p>
+
+        <figure>
+          <img src="munnar.jpg" alt="Green tea plantations covered in morning mist in Munnar"
+               title="Tea plantations in Munnar" width="600">
+          <figcaption>Tea gardens of Munnar at sunrise.</figcaption>
+        </figure>
+
+        <p>Do not miss Eravikulam National Park, Mattupetty Dam and a tea museum
+        visit to learn how the famous Kerala tea is made.</p>
+
+        <section id="media">
+          <h3>Watch: A Day in Munnar</h3>
+          <video controls width="560" poster="munnar.jpg" title="Munnar travel video">
+            <source src="munnar.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </section>
+      </article>
+    </main>
+
+    <aside role="complementary" aria-label="Related posts">
+      <h3>Related Posts</h3>
+      <ul>
+        <li><a href="#">Backwaters of Alleppey</a></li>
+        <li><a href="#">Trekking in Coorg</a></li>
+        <li><a href="#">Beaches of Goa</a></li>
+        <li><a href="#">Top 10 Hill Stations</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <footer role="contentinfo">
+    <p>&copy; 2025 Wanderlust Diaries |
+      Contact: <a href="mailto:info@wanderlust.example">info@wanderlust.example</a> |
+      <a href="https://www.keralatourism.org" target="_blank" rel="noopener noreferrer">Kerala Tourism (opens in new tab)</a>
+    </p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+</body>
+</html>
