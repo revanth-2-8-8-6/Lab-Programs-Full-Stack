@@ -1,0 +1,11 @@
+p {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  width: 300px;
+  max-width: 100%;
+  margin-top: 16px;
+}
