@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 1: CSS Selectors</title>
+
+  <style>
+    p {
+      color: #37474f;
+      font-family: Arial, sans-serif;
+    }
+
+    #intro-box {
+      padding: 16px;
+      border: 2px solid #1565c0;
+      background: #e3f2fd;
+    }
+
+    .highlight {
+      color: #c62828;
+      font-weight: bold;
+    }
+
+    a[href*="http"] {
+      color: #6a1b9a;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #ef6c00;
+      text-decoration: underline;
+    }
+
+    p::first-letter {
+      font-size: 1.5em;
+      font-weight: bold;
+    }
+
+    li:nth-child(even) {
+      background: #fff3cd;
+    }
+
+    h2::before {
+      content: "✦ ";
+      color: #ef6c00;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Selectors</h1>
+
+  <h2>Introduction</h2>
+  <div id="intro-box">
+    <p>This paragraph is inside the uniquely identified div.</p>
+  </div>
+
+  <p>Element selectors can style every paragraph.</p>
+  <p>Hover over the link to see the hover effect.</p>
+  <p><a href="https://example.com">External link</a></p>
+
+  <h2>My List</h2>
+  <ul>
+    <li class="highlight">First highlighted item</li>
+    <li>Second item</li>
+    <li class="highlight">Third highlighted item</li>
+    <li>Fourth item</li>
+  </ul>
+</body>
+</html>
