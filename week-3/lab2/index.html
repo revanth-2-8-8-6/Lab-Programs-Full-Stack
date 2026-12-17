@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 2: CSS Box Model</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+    }
+
+    .examples {
+      margin: 16px 0 32px;
+      padding: 16px;
+      border: 2px dashed #78909c;
+      background: white;
+    }
+
+    .box {
+      width: 180px;
+      height: 120px;
+      margin: 10px;
+      padding: 20px;
+      border: 5px solid;
+      border-radius: 12px;
+      background: #e3f2fd;
+      text-align: center;
+    }
+
+    .one { border-color: #e53935; }
+    .two { border-color: #43a047; }
+    .three { border-color: #1e88e5; }
+
+    .block-demo .box {
+      display: block;
+    }
+
+    .inline-demo .box {
+      display: inline;
+    }
+
+    .inline-block-demo .box {
+      display: inline-block;
+      vertical-align: top;
+    }
+
+    .sizing {
+      width: 240px;
+      padding: 20px;
+      border: 8px solid #6a1b9a;
+      margin: 10px;
+      background: #f3e5f5;
+    }
+
+    .content-box {
+      box-sizing: content-box;
+    }
+
+    .border-box {
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Box Model and Layout Fundamentals</h1>
+
+  <h2>Display: block</h2>
+  <div class="examples block-demo">
+    <div class="box one">Box 1</div>
+    <div class="box two">Box 2</div>
+    <div class="box three">Box 3</div>
+  </div>
+
+  <h2>Display: inline</h2>
+  <div class="examples inline-demo">
+    <div class="box one">Box 1</div>
+    <div class="box two">Box 2</div>
+    <div class="box three">Box 3</div>
+  </div>
+
+  <h2>Display: inline-block</h2>
+  <div class="examples inline-block-demo">
+    <div class="box one">Box 1</div>
+    <div class="box two">Box 2</div>
+    <div class="box three">Box 3</div>
+  </div>
+
+  <h2>Box-sizing comparison</h2>
+  <div class="sizing content-box">content-box: padding and border add to width</div>
+  <div class="sizing border-box">border-box: padding and border fit inside width</div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 5: Transitions and Animations</title>
+
+  <style>
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-content: center;
+      gap: 40px;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    button {
+      padding: 12px 24px;
+      border: 0;
+      border-radius: 6px;
+      background: #1565c0;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background: #ef6c00;
+    }
+
+    .spinner {
+      width: 70px;
+      height: 70px;
+      margin: auto;
+      border: 10px solid #ddd;
+      border-top-color: #e53935;
+      border-radius: 50%;
+      animation: rotate 2s linear infinite;
+    }
+
+    @keyframes rotate {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Transitions and Animations</h1>
+  <button>Hover over me</button>
+  <div class="spinner" aria-label="Rotating animation"></div>
+</body>
+</html>

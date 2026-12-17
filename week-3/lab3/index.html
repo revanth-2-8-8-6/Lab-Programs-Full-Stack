@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 3: Positioning and Float</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding-top: 70px;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #263238;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 16px 24px;
+      background: #263238;
+      color: white;
+      z-index: 10;
+    }
+
+    main {
+      padding: 24px;
+    }
+
+    .position-demo {
+      min-height: 180px;
+      padding: 16px;
+      border: 2px dashed #90a4ae;
+      background: #f5f7f8;
+    }
+
+    .position-box {
+      display: inline-block;
+      width: 120px;
+      height: 80px;
+      margin: 10px;
+      padding: 10px;
+      background: #bbdefb;
+      border: 2px solid #1565c0;
+    }
+
+    .relative-box {
+      position: relative;
+      top: 18px;
+      left: 20px;
+      background: #c8e6c9;
+      border-color: #2e7d32;
+    }
+
+    .float-image {
+      float: left;
+      width: 180px;
+      height: 120px;
+      margin: 0 16px 12px 0;
+      object-fit: cover;
+    }
+
+    .float-section::after {
+      content: "";
+      display: block;
+      clear: both;
+    }
+
+    .layout {
+      position: relative;
+      min-height: 220px;
+      padding: 20px 20px 20px 220px;
+      background: #eceff1;
+    }
+
+    .sidebar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 200px;
+      height: 100%;
+      padding: 20px;
+      background: #bbdefb;
+    }
+
+    .content {
+      padding: 16px;
+      background: white;
+    }
+
+    .sticky-note {
+      position: sticky;
+      top: 70px;
+      padding: 12px;
+      background: #fff9c4;
+      border: 1px solid #f9a825;
+    }
+  </style>
+</head>
+<body>
+  <header>Fixed header — stays visible while scrolling</header>
+
+  <main>
+    <h1>Advanced Positioning and Float</h1>
+
+    <h2>Static and Relative Positioning</h2>
+    <div class="position-demo">
+      <div class="position-box">Static (default)</div>
+      <div class="position-box relative-box">Relative (offset)</div>
+      <div class="position-box">Static</div>
+    </div>
+
+    <section class="float-section">
+      <h2>Float an Image</h2>
+      <img class="float-image"
+           src="https://placehold.co/360x240"
+           alt="Placeholder image">
+      <p>
+        This paragraph flows beside the image because the image is floated left.
+        The text wraps around the image and continues below it. The section clears
+        the float so the next content starts beneath this layout.
+      </p>
+    </section>
+
+    <h2>Absolute Sidebar and Fluid Content</h2>
+    <div class="layout">
+      <aside class="sidebar">Absolute-positioned sidebar</aside>
+      <section class="content">
+        <h3>Main Content</h3>
+        <p>This content area uses the remaining space beside the sidebar.</p>
+      </section>
+    </div>
+
+    <div style="height: 500px; padding-top: 20px;">
+      <div class="sticky-note">This note sticks near the top while scrolling.</div>
+      <p>Scroll to see the fixed header and sticky note.</p>
+    </div>
+  </main>
+</body>
+</html>
